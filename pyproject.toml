@@ -24,7 +24,7 @@ typing-extensions = "^4.3.0"
 [tool.poetry.group.dev.dependencies]
 pylint = "^2.15.3"
 mypy = "^0.971"
-black = "^22.8.0"
+black = ">=22.8,<25.0"
 perflint = "^0.7.3"
 coverage = "^6.4.4"
 cosmic-ray = "^8.3.5"
